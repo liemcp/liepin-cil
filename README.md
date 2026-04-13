@@ -50,7 +50,7 @@ pip install -e ".[dev]"
 #### 方式二 — uv（与本仓库开发环境一致）
 
 ```bash
-git clone https://github.com/liubx009/liepin-cli.git
+git clone https://github.com/liepin-tech-2026/liepin-cli.git
 cd liepin-cli
 uv sync
 ```
@@ -60,7 +60,7 @@ uv sync
 #### 方式三 — 从源码可编辑安装
 
 ```bash
-git clone https://github.com/liubx009/liepin-cli.git
+git clone https://github.com/liepin-tech-2026/liepin-cli.git
 cd liepin-cli
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
@@ -73,7 +73,7 @@ pip install -e ".[dev]"
 **方式 A — `npx`（使用官方 `skills` 工具从 GitHub 安装，需 Node.js）**
 
 ```bash
-npx skills add liubx009/liepin-cli -y -g
+npx skills add liepin-tech-2026/liepin-cli -y -g
 ```
 
 **方式 B — `uv`（无需 Node，推荐在已克隆本仓库时使用）**
@@ -127,7 +127,7 @@ liepin-cli resume get --output json
 有 Node 时优先：
 
 ```bash
-npx skills add liubx009/liepin-cli -y -g
+npx skills add liepin-tech-2026/liepin-cli -y -g
 ```
 
 无 Node 或用户已克隆本仓库时，在仓库根目录执行：
@@ -203,7 +203,7 @@ liepin-cli resume get --help
 ### 推荐之一：`npx skills add`（需 Node.js）
 
 ```bash
-npx skills add liubx009/liepin-cli -y -g
+npx skills add liepin-tech-2026/liepin-cli -y -g
 ```
 
 仓库根目录提供 `skills/liepin-cli/`（含 `SKILL.md`、`reference.md`、`README.md`、`install-targets.json`），供 **skills** 工具从 GitHub 拉取。
